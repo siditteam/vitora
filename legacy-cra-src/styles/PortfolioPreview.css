@@ -1,0 +1,19 @@
+.portfolio-preview {
+  padding: 3rem 1.5rem;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.portfolio-gallery {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.portfolio-gallery img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}

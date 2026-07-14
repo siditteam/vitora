@@ -1,0 +1,119 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 72px;
+  padding: 0 clamp(18px, 4vw, 42px);
+  border-bottom: 1px solid rgba(246, 239, 227, 0.12);
+  background: rgba(15, 13, 11, 0.78);
+  color: #f6efe3;
+  backdrop-filter: blur(18px);
+}
+
+.navbar-logo {
+  font-family: 'Geist Mono', 'SFMono-Regular', Consolas, monospace;
+  font-size: 0.92rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.navbar-panel {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 4vw, 42px);
+}
+
+.navbar-links,
+.family-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.4vw, 26px);
+}
+
+.navbar-links a,
+.family-links a {
+  color: rgba(246, 239, 227, 0.76);
+  font-size: 0.86rem;
+  transition: color 160ms ease;
+}
+
+.family-links {
+  padding-left: clamp(16px, 2vw, 26px);
+  border-left: 1px solid rgba(246, 239, 227, 0.14);
+}
+
+.family-links a {
+  font-family: 'Geist Mono', 'SFMono-Regular', Consolas, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.navbar-links a:hover,
+.family-links a:hover {
+  color: #b87943;
+}
+
+.navbar-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(246, 239, 227, 0.16);
+  border-radius: 3px;
+  background: transparent;
+  color: #f6efe3;
+}
+
+.navbar-toggle span {
+  display: block;
+  width: 18px;
+  height: 1px;
+  margin: 5px auto;
+  background: currentColor;
+}
+
+@media (max-width: 900px) {
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-panel {
+    position: fixed;
+    top: 72px;
+    right: 0;
+    left: 0;
+    display: none;
+    align-items: stretch;
+    border-bottom: 1px solid rgba(246, 239, 227, 0.14);
+    background: #0f0d0b;
+    padding: 18px;
+  }
+
+  .navbar-panel.show {
+    display: grid;
+    gap: 24px;
+  }
+
+  .navbar-links,
+  .family-links {
+    display: grid;
+    gap: 16px;
+  }
+
+  .navbar-links a {
+    display: block;
+    font-size: 1.8rem;
+  }
+
+  .family-links {
+    border-left: 0;
+    border-top: 1px solid rgba(246, 239, 227, 0.14);
+    padding: 18px 0 0;
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+build/
+.next/
+*.tsbuildinfo
+.env
+.env.*
+*.log
+.cra-dev*.stdout.log
+.cra-dev*.stderr.log
+.static-preview*.stdout.log
+.static-preview*.stderr.log
+.vercel
+.env*
