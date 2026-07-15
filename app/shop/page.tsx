@@ -110,7 +110,11 @@ export default function ShopPage() {
         </div>
       </section>
 
-      <section className="section daily-core-tale" aria-labelledby="daily-core-tale-title">
+      <section
+        className="section daily-core-tale"
+        id="daily-core-story"
+        aria-labelledby="daily-core-tale-title"
+      >
         <div className="shell grid-2 daily-core-tale-layout">
           <div className="daily-core-tale-visual">
             <span className="daily-core-tale-orbit" aria-hidden />
@@ -213,14 +217,13 @@ export default function ShopPage() {
         </div>
 
         <div className="shell daily-core-source-note">
-          Historical context: {" "}
-          <a href="https://pubmed.ncbi.nlm.nih.gov/33327732/" target="_blank" rel="noreferrer">
-            saffron across traditional medical systems
-          </a>
-          {" · "}
-          <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3252722/" target="_blank" rel="noreferrer">
-            Ashwagandha in Ayurveda’s rasayana tradition
-          </a>
+          <p className="mono">Carried through time</p>
+          <p>
+            Kesar has travelled through Ayurvedic, Persian, Unani and Chinese traditions,
+            while Ashwagandha has long belonged to Ayurveda’s rasayana practice—the art of
+            supporting resilience through considered daily ritual. Daily Core brings that
+            inherited intelligence into a clearly measured modern system.
+          </p>
         </div>
       </section>
     </>
