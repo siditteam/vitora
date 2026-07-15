@@ -8,8 +8,8 @@ export default function ContactPage() {
           <p className="eyebrow">Contact</p>
           <h1 className="section-title">Questions, partners and support.</h1>
           <p className="copy">
-            Use this prototype form for routing structure. Connect a verified support
-            inbox or CRM before launch.
+            Ask about a formula, an order, distribution or the Vitora approach.
+            Share a few details and the right member of the team will respond.
           </p>
         </div>
         <ContactForm />

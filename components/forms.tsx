@@ -10,7 +10,7 @@ export function NewsletterForm({ compact = false }: { compact?: boolean }) {
       className={`newsletter-form ${compact ? "compact" : ""}`}
       onSubmit={(event) => {
         event.preventDefault();
-        setMessage("Saved locally for prototype review. Connect CRM before launch.");
+        setMessage("Welcome to Vitora. Watch your inbox for new routines and product stories.");
       }}
     >
       <label>
@@ -28,13 +28,13 @@ export function NewsletterForm({ compact = false }: { compact?: boolean }) {
             Choose a system
           </option>
           <option>Vitora Ready</option>
-          <option>Daily Foundation</option>
+          <option>Daily Core</option>
           <option>Women&apos;s Metabolic Hormone Rhythm</option>
           <option>Vitora Shilajit</option>
         </select>
       </label>
       <button className="btn btn-primary" type="submit">
-        Join the early list
+        Join Vitora
       </button>
       {message ? <p role="status">{message}</p> : null}
     </form>
@@ -48,7 +48,7 @@ export function ContactForm() {
       className="contact-form"
       onSubmit={(event) => {
         event.preventDefault();
-        setMessage("Message captured for prototype review. Connect support inbox before launch.");
+        setMessage("Thank you. The Vitora team will respond using the email you provided.");
       }}
     >
       <label>

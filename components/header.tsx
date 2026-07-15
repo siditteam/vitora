@@ -27,7 +27,7 @@ export function Header() {
   return (
     <header className="site-header">
       <div className="announcement">
-        Modern Ayurvedic vitality systems · Vitora Ready available now
+        Vitora Ready + Daily Core · Available now
       </div>
       <nav className="nav shell" aria-label="Primary navigation">
         <Link className="wordmark" href="/" onClick={() => setOpen(false)}>
@@ -64,7 +64,12 @@ export function Header() {
           </button>
         </div>
       </nav>
-      <div id="mobile-menu" className={`mobile-menu ${open ? "is-open" : ""}`}>
+      <div
+        id="mobile-menu"
+        className={`mobile-menu ${open ? "is-open" : ""}`}
+        aria-hidden={!open}
+        inert={open ? undefined : true}
+      >
         <div className="shell mobile-menu-inner">
           {nav.map(([label, href]) => (
             <Link href={href} key={href} onClick={() => setOpen(false)}>

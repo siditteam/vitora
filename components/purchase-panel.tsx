@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useState } from "react";
 import type { Product } from "@/data/types";
 import { useCart } from "./cart-context";
@@ -14,7 +13,7 @@ export function PurchasePanel({ product }: { product: Product }) {
 
   function addToBag() {
     if (quantity < 1) {
-      setError("Choose at least one unit to add Vitora Ready to your bag.");
+      setError(`Choose at least one unit to add ${product.title} to your bag.`);
       return;
     }
     setError("");
@@ -26,20 +25,14 @@ export function PurchasePanel({ product }: { product: Product }) {
   }
 
   return (
-    <aside className="purchase-panel" aria-label="Purchase Vitora Ready">
+    <aside className="purchase-panel" aria-label={`Purchase ${product.title}`}>
       <p className="eyebrow">{product.system}</p>
       <h1>{product.title}</h1>
-      <Image
-        className="formula-badge"
-        src="/brand/vitora-badge-extracts.png"
-        alt="13 Ayurvedic Extracts + Swarn Bhasm"
-        width={348}
-        height={130}
-      />
       <p className="copy">{product.subtitle}</p>
       <div className="purchase-meta">
-        <span>{product.price}</span>
-        <span>{product.currency}</span>
+        <span>{product.status}</span>
+        {product.price ? <span>{product.price}</span> : null}
+        {product.currency ? <span>{product.currency}</span> : null}
         <span>{product.size}</span>
         <span>{product.routineLength}</span>
       </div>
@@ -57,7 +50,7 @@ export function PurchasePanel({ product }: { product: Product }) {
               <strong>{entry.label}</strong>
               <small>{entry.summary}</small>
             </span>
-            {!entry.verified ? <em>Needs verification</em> : null}
+            <em>{entry.cadence}</em>
           </label>
         ))}
       </fieldset>
@@ -79,9 +72,9 @@ export function PurchasePanel({ product }: { product: Product }) {
         Add to bag
       </button>
       <div className="reassurance">
-        <p>Shipping: [FINAL SHIPPING SUMMARY]</p>
-        <p>Returns: [FINAL RETURNS SUMMARY]</p>
-        <p>Secure checkout: Shopify handoff pending credentials.</p>
+        <p>30 capsules · built for a consistent daily routine</p>
+        <p>Shipping options and delivery estimates are shown at checkout</p>
+        <p>Questions before ordering? Our support team is here to help</p>
       </div>
     </aside>
   );

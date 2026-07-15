@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { vitoraReady } from "@/data/vitora";
+import { dailyCore, vitoraReady } from "@/data/vitora";
 
 const envSchema = z.object({
   SHOPIFY_STORE_DOMAIN: z.string().optional(),
@@ -21,12 +21,13 @@ export interface CommerceAdapter {
 
 class MockCommerceAdapter implements CommerceAdapter {
   async getProduct(handle: string): Promise<CommerceProduct | null> {
-    if (handle !== vitoraReady.handle) return null;
+    const product = [vitoraReady, dailyCore].find((entry) => entry.handle === handle);
+    if (!product) return null;
     return {
       handle,
-      title: vitoraReady.title,
-      price: vitoraReady.price,
-      currency: vitoraReady.currency,
+      title: product.title,
+      price: product.price,
+      currency: product.currency,
       availableForSale: true,
       source: "mock"
     };

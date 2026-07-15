@@ -1,11 +1,13 @@
 import type { MetadataRoute } from "next";
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+
 const routes = [
   "",
   "/shop",
   "/systems",
   "/products/vitora-ready",
-  "/systems/daily-vitality",
+  "/products/daily-core",
   "/systems/womens-vitality",
   "/systems/mineral-vitality",
   "/our-standard",
@@ -19,14 +21,12 @@ const routes = [
   "/legal/terms",
   "/legal/shipping",
   "/legal/returns",
-  "/legal/disclaimer",
-  "/account",
-  "/cart"
+  "/legal/disclaimer"
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((route) => ({
-    url: `https://vitora.example${route}`,
-    lastModified: new Date("2026-07-14")
+    url: `${siteUrl}${route}`,
+    lastModified: new Date("2026-07-15")
   }));
 }

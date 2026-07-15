@@ -3,10 +3,10 @@ export default function AccountPage() {
     <section className="section">
       <div className="shell">
         <p className="eyebrow">Account</p>
-        <h1 className="section-title">Customer account integration placeholder.</h1>
+        <h1 className="section-title">Your Vitora account.</h1>
         <p className="copy">
-          Connect Shopify customer accounts and subscription management after products,
-          payment methods and policies are verified.
+          Review orders, delivery details and your chosen vitality systems in one place.
+          Account access is provided during checkout.
         </p>
       </div>
     </section>

@@ -7,7 +7,7 @@ import { SystemCard } from "@/components/ui";
 export const metadata: Metadata = {
   title: "Systems",
   description:
-    "Every Vitora system pairs a formula with a daily practice. Vitora Ready is available now."
+    "Every Vitora system pairs a formula with a daily practice. Vitora Ready and Daily Core are available now."
 };
 
 export default function SystemsPage() {
@@ -38,16 +38,15 @@ export default function SystemsPage() {
           </Reveal>
           <Reveal effect="mask" delay={80}>
             <h1 className="section-title">
-              <SplitWords text="A growing architecture for vitality." />
+              <SplitWords text="Choose your system for vitality." />
             </h1>
           </Reveal>
           <Reveal effect="up" delay={250}>
             <p className="copy">
-              The activity of doing the ritual creates the vitality — not the
-              formula alone. Every Vitora system pairs a formula with a daily
-              practice. Vitora Ready appears first because it is available now.
-              Coming-soon systems establish scale without pretending finished
-              products already exist.
+              Every Vitora system pairs a clearly defined formula with a daily
+              practice. Choose Vitora Ready for men&apos;s energy, stamina and
+              wellness, or Daily Core for unisex everyday balance and resilience.
+              Future systems extend the same disciplined approach to new needs.
             </p>
           </Reveal>
         </div>

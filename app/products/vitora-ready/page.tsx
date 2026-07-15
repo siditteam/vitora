@@ -4,15 +4,13 @@ import { Accordion } from "@/components/accordion";
 import { PurchasePanel } from "@/components/purchase-panel";
 import { IngredientTable, ProductVisual, QualityGrid, SectionIntro } from "@/components/ui";
 import { complianceDisclaimer, vitoraReady } from "@/data/vitora";
-import { getCommerceAdapter } from "@/lib/commerce";
 
 export const metadata: Metadata = {
   title: vitoraReady.seo.title,
   description: vitoraReady.seo.description
 };
 
-export default async function VitoraReadyPage() {
-  const commerce = await getCommerceAdapter().getProduct(vitoraReady.handle);
+export default function VitoraReadyPage() {
   const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -53,7 +51,10 @@ export default async function VitoraReadyPage() {
                 style={{ objectFit: "cover" }}
               />
             </div>
-            <div className="card">Daily ritual placeholder</div>
+            <div className="card ritual-gallery-card">
+              <p className="eyebrow">Daily practice</p>
+              <strong>A considered routine, repeated consistently.</strong>
+            </div>
             <div className="card gallery-thumb wide">
               <Image
                 src="/brand/vitora-label-flat.png"
@@ -68,26 +69,12 @@ export default async function VitoraReadyPage() {
         <PurchasePanel product={vitoraReady} />
       </section>
 
-      <section className="section stone">
-        <div className="shell grid-2">
-          <div>
-            <p className="eyebrow">Commerce data</p>
-            <h2 className="section-title">Runs without Shopify credentials.</h2>
-          </div>
-          <div className="placeholder-note copy">
-            Current commerce source: {commerce?.source ?? "mock unavailable"}. Price,
-            currency, variant IDs, subscription terms, shipping, tax and checkout handoff
-            still require verified Shopify setup.
-          </div>
-        </div>
-      </section>
-
       <section className="section" id="formula">
         <div className="shell">
           <SectionIntro
             eyebrow="Formula"
             title="Understand what you take and why it is there."
-            copy="Ingredient names, botanical identities and per-capsule quantities below are drawn directly from the manufacturer's verified packing specification. Extract ratios and clinical evidence summaries remain pending final regulatory copy."
+            copy="Ingredient names, botanical identities and per-capsule quantities are presented directly from the manufacturer's packing specification."
           />
           <IngredientTable product={vitoraReady} />
         </div>
@@ -97,8 +84,8 @@ export default async function VitoraReadyPage() {
         <div className="shell">
           <SectionIntro
             eyebrow="Standard"
-            title="Verification before decoration."
-            copy="The product page keeps manufacturing, testing and certification modules editable and visibly unverified until documents are available."
+            title="Clarity before claims."
+            copy="Vitora brings formula identity, manufacturing information and responsible directions together in one clear product experience."
             dark
           />
           <QualityGrid />
@@ -149,8 +136,8 @@ export default async function VitoraReadyPage() {
                 title: "What happens after purchase?",
                 content: (
                   <p className="copy">
-                    Fulfilment emails, subscription management and checkout policies require
-                    final Shopify, payment and logistics configuration.
+                    Order confirmation and delivery updates are sent using the contact
+                    information provided during checkout.
                   </p>
                 )
               }

@@ -11,15 +11,15 @@ export default function FaqPage() {
           items={[
             {
               title: "Is Vitora only for men?",
-              content: <p className="copy">No. Vitora is a parent vitality systems company. Vitora Ready is the first launch formula and is designed for men.</p>
+              content: <p className="copy">No. Vitora Ready is designed for men, while Daily Core is a unisex formula for everyday vitality, balance and resilience.</p>
             },
             {
               title: "Is Vitora Ready a sex-performance product?",
               content: <p className="copy">No. It is positioned for men&apos;s daily vitality, stamina, stress resilience and overall wellness.</p>
             },
             {
-              title: "Are certifications final?",
-              content: <p className="copy">No. Certification and testing claims require final documentation before public launch.</p>
+              title: "How does Vitora present quality information?",
+              content: <p className="copy">Vitora uses product packing specifications for ingredient identities, quantities, manufacturing information and pack standards. Independent testing claims are published only when supporting documentation is available.</p>
             },
             {
               title: "Does the Vitality Assessment diagnose conditions?",

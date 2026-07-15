@@ -31,12 +31,14 @@ export type System = {
   number: string;
   name: string;
   formula: string;
-  status: "Available now" | "Coming soon" | "Confirmed";
+  status: "Available now" | "Coming soon";
   audience: string;
   description: string;
   purpose: string;
   accent: string;
   productHandle?: string;
+  productImage?: string;
+  productImageAlt?: string;
   ritual?: Ritual;
 };
 
@@ -72,6 +74,37 @@ export type Product = {
     title: string;
     description: string;
   };
+};
+
+export type HeroProduct = {
+  id: string;
+  handle: string;
+  name: string;
+  eyebrow: string;
+  headlineLines: string[];
+  sub: string;
+  description: string;
+  benefits: string[];
+  routineFacts: string[];
+  ingredientsLine: string;
+  ctaPrimary: { label: string; href: string };
+  ctaSecondary: { label: string; href: string };
+  formulaHref: string;
+  proofBadge: string;
+  proofText: string;
+  sideLabel: string;
+  bottleImage: string;
+  bottleAlt: string;
+  bottleWidth: number;
+  bottleHeight: number;
+  /**
+   * Compensates for cutouts that have real headroom/footroom baked into the
+   * canvas (unlike a tight bleed-to-edge crop). Computed as:
+   * (reference bottle's bbox-height / bbox-width) / (this bottle's bbox-height / bbox-width)
+   * so every product's bottle renders at the same physical size at a given
+   * container width. 1 = no correction needed (tight crop, like Ready's).
+   */
+  bottleScale: number;
 };
 
 export type Article = {

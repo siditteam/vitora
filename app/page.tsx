@@ -1,185 +1,21 @@
 import Image from "next/image";
 import Link from "next/link";
-import { articles, complianceDisclaimer, systems, vitoraReady } from "@/data/vitora";
+import { articles, complianceDisclaimer, heroProducts, systems, vitoraReady } from "@/data/vitora";
 import { NewsletterForm } from "@/components/forms";
+import { HeroCarousel } from "@/components/hero-carousel";
+import { MarketingVideos } from "@/components/marketing-videos";
 import { Parallax, Reveal, SplitWords } from "@/components/motion";
 import { QualityGrid, SectionIntro, SystemCard } from "@/components/ui";
 
 export default function HomePage() {
-  const ready = systems.find((system) => system.productHandle === "vitora-ready");
+  const available = systems.filter((system) => system.productHandle);
   const upcoming = systems.filter((system) => !system.productHandle);
 
   return (
     <>
       <section className="hero" style={{ overflow: "hidden" }}>
         <div className="shell">
-          <div className="grid-2">
-            <div className="hero-copy">
-              <Reveal effect="fade">
-                <p className="eyebrow">Vitora · A system for vitality</p>
-              </Reveal>
-              <Reveal effect="mask" delay={80}>
-                <h1 className="display">
-                  Not a shortcut.
-                  <br />A system.
-                </h1>
-              </Reveal>
-              <Reveal effect="up" delay={250}>
-                <p className="subhead" style={{ maxWidth: "44ch" }}>
-                  Modern vitality systems built on Ayurvedic intelligence,
-                  responsible formulation and scientific transparency.
-                </p>
-              </Reveal>
-              <Reveal effect="up" delay={350}>
-                <div className="button-row" style={{ marginTop: "32px" }}>
-                  <Link className="btn btn-primary" href="/systems">
-                    Explore the Systems
-                  </Link>
-                  <Link className="btn btn-secondary" href="/products/vitora-ready">
-                    Shop Vitora Ready
-                  </Link>
-                </div>
-              </Reveal>
-              <Reveal effect="up" delay={450}>
-                <div className="proof-strip">
-                  <span className="badge">Available now</span>
-                  <p>
-                    <strong>Vitora Ready</strong> — 13 extracts + Swarn Bhasm,
-                    one capsule a day.{" "}
-                    <Link className="text-link" href="/products/vitora-ready">
-                      View formula
-                    </Link>
-                  </p>
-                </div>
-              </Reveal>
-            </div>
-            <div className="stage">
-              <div className="stage-glow" aria-hidden />
-              <div className="stage-rings" aria-hidden>
-                <span />
-                <span />
-                <span />
-              </div>
-              <div
-                className="stage-el stage-ingredient stage-ingredient-capsule"
-                style={{ top: "5%", right: "7%", width: "clamp(60px, 6vw, 96px)" }}
-              >
-                <Parallax speed={0.3}>
-                  <Image
-                    src="/images/elements/capsule-single.webp"
-                    alt=""
-                    width={190}
-                    height={190}
-                    className="drift"
-                    aria-hidden
-                  />
-                </Parallax>
-              </div>
-              <div
-                className="stage-el stage-ingredient stage-ingredient-capsules"
-                style={{ bottom: "12%", left: "1%", width: "clamp(84px, 9vw, 136px)" }}
-              >
-                <Parallax speed={-0.22}>
-                  <Image
-                    src="/images/elements/capsule-cluster.webp"
-                    alt=""
-                    width={260}
-                    height={287}
-                    className="drift-slow"
-                    aria-hidden
-                  />
-                </Parallax>
-              </div>
-              <div
-                className="stage-el stage-ingredient stage-ingredient-root"
-                style={{ bottom: "3%", right: "3%", width: "clamp(90px, 9vw, 150px)", opacity: 0.92 }}
-              >
-                <Parallax speed={0.16}>
-                  <Image
-                    src="/images/elements/ashwagandha.webp"
-                    alt=""
-                    width={280}
-                    height={221}
-                    className="drift-slow"
-                    aria-hidden
-                  />
-                </Parallax>
-              </div>
-              <div
-                className="stage-el stage-ingredient stage-ingredient-kesar"
-                style={{ top: "17%", left: "2%", width: "clamp(74px, 8vw, 126px)", opacity: 0.94 }}
-              >
-                <Parallax speed={-0.18}>
-                  <Image
-                    src="/images/elements/kesar.webp"
-                    alt=""
-                    width={240}
-                    height={217}
-                    className="drift"
-                    aria-hidden
-                  />
-                </Parallax>
-              </div>
-              <div
-                className="stage-el stage-ingredient stage-ingredient-shilajit"
-                style={{ top: "39%", right: "-2%", width: "clamp(82px, 8vw, 132px)", opacity: 0.9 }}
-              >
-                <Parallax speed={0.24}>
-                  <Image
-                    src="/images/elements/shilajit.webp"
-                    alt=""
-                    width={240}
-                    height={240}
-                    className="drift-slow"
-                    aria-hidden
-                  />
-                </Parallax>
-              </div>
-              <div
-                className="stage-el stage-ingredient stage-ingredient-musali"
-                style={{ top: "56%", left: "-4%", width: "clamp(92px, 9vw, 156px)", opacity: 0.9 }}
-              >
-                <Parallax speed={0.2}>
-                  <Image
-                    src="/images/elements/safed-musali.webp"
-                    alt=""
-                    width={280}
-                    height={220}
-                    className="drift-slow"
-                    aria-hidden
-                  />
-                </Parallax>
-              </div>
-              <div
-                className="stage-el stage-ingredient stage-ingredient-orbit"
-                style={{ top: "73%", right: "18%", width: "clamp(48px, 5vw, 82px)", opacity: 0.82 }}
-              >
-                <Parallax speed={-0.14}>
-                  <Image
-                    src="/images/elements/capsule-single.webp"
-                    alt=""
-                    width={190}
-                    height={190}
-                    className="drift"
-                    aria-hidden
-                  />
-                </Parallax>
-              </div>
-              <Reveal effect="scale" delay={150}>
-                <Image
-                  className="stage-product"
-                  src="/images/elements/bottle-front.webp"
-                  alt="Vitora Ready — Ayurvedic capsules for men's energy, stamina and wellness"
-                  width={613}
-                  height={1200}
-                  style={{ width: "clamp(210px, 20vw, 290px)", height: "auto" }}
-                  priority
-                />
-              </Reveal>
-              <span className="stage-shadow" aria-hidden />
-              <p className="vertical-caption mono">Ready / 30-day routine</p>
-            </div>
-          </div>
+          <HeroCarousel products={heroProducts} />
           <Reveal effect="fade" delay={300}>
             <div
               className="ticker mono"
@@ -196,8 +32,8 @@ export default function HomePage() {
                       "Shilajit",
                       "Safed Musali",
                       "Kesar",
-                      "Third-party tested",
-                      "No exaggerated claims"
+                      "Clearly stated quantities",
+                      "30-day daily systems"
                     ].map((item) => (
                       <span key={item}>
                         {item} <i>·</i>
@@ -233,10 +69,16 @@ export default function HomePage() {
           <SectionIntro
             eyebrow="Systems"
             title="Explore the Vitora systems."
-            copy="Ready is commercially prominent because it is available now. The wider architecture shows where Vitora grows next without distracting from the launch formula."
+            copy="Choose between two available daily systems, each built around a clear purpose, a transparent formula and a repeatable routine."
           />
           <div className="system-grid">
-            {ready ? <SystemCard system={ready} dominant /> : null}
+            {available.map((system) => (
+              <SystemCard
+                system={system}
+                dominant={system.productHandle === "vitora-ready"}
+                key={system.id}
+              />
+            ))}
             {upcoming.map((system) => (
               <SystemCard system={system} key={system.id} />
             ))}
@@ -244,27 +86,20 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section graphite">
+      <section className="section graphite ready-spotlight" id="vitora-ready-spotlight">
         <div className="shell grid-2">
-          <div className="meet-visual">
-            <Parallax speed={0.2} className="meet-visual-accent">
-              <Image
-                src="/images/elements/capsule-single.webp"
-                alt=""
-                width={90}
-                height={90}
-                className="drift"
-                aria-hidden
-              />
-            </Parallax>
+          <div className="ready-splash-visual">
+            <span className="ready-splash-orbit" aria-hidden />
             <Reveal effect="scale">
               <Image
-                src="/images/elements/bottle-upright.webp"
-                alt="Vitora Ready bottle"
-                width={340}
-                height={658}
+                src="/images/elements/bottle-splash-hero.webp"
+                alt="Vitora Ready bottle surrounded by a warm golden splash and capsules"
+                width={1200}
+                height={1200}
+                sizes="(max-width: 860px) 100vw, 52vw"
               />
             </Reveal>
+            <p className="ready-splash-code mono">Ready / System 01</p>
           </div>
           <div>
             <Reveal effect="fade">
@@ -291,6 +126,17 @@ export default function HomePage() {
               </div>
             </Reveal>
           </div>
+        </div>
+      </section>
+
+      <section className="section marketing-video-section">
+        <div className="shell">
+          <SectionIntro
+            eyebrow="Vitora in motion"
+            title="Ready looks like this."
+            copy="Three short films about the product, the routine and how Ready fits into real life."
+          />
+          <MarketingVideos />
         </div>
       </section>
 
@@ -369,12 +215,57 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="section ready-ritual-section" id="daily-ritual">
+        <div className="shell grid-2 ready-ritual-layout">
+          <div className="ready-ritual-visual">
+            <span className="ready-ritual-ring" aria-hidden />
+            <Parallax speed={0.12}>
+              <Image
+                src="/images/elements/bottle-upright.webp"
+                alt="Vitora Ready bottle"
+                width={613}
+                height={1200}
+                sizes="(max-width: 860px) 72vw, 36vw"
+              />
+            </Parallax>
+            <span className="ready-ritual-shadow" aria-hidden />
+            <p className="ready-ritual-code mono">Ready / Daily practice</p>
+          </div>
+          <div className="ready-ritual-copy">
+            <p className="eyebrow">Daily ritual</p>
+            <h2 className="section-title">Designed to become part of the day.</h2>
+            <p className="copy">
+              Vitora Ready works best as a considered practice: clear directions,
+              consistent use and the daily foundations that support long-term vitality.
+            </p>
+            <div className="ready-ritual-steps">
+              {[
+                ["01", "Follow the label", "Use according to the approved product directions."],
+                ["02", "Stay consistent", "Build the formula into a routine you can repeat."],
+                ["03", "Support the system", "Prioritise sleep, movement, nutrition and recovery."]
+              ].map(([number, title, copy]) => (
+                <article key={number}>
+                  <span className="mono">{number}</span>
+                  <div>
+                    <h3>{title}</h3>
+                    <p>{copy}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+            <Link className="btn btn-dark" href="/products/vitora-ready">
+              Explore Vitora Ready
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <section className="section dark">
         <div className="shell">
           <SectionIntro
             eyebrow="Quality"
             title="Know what is inside. Know why it is there."
-            copy="Verified documentation is not replaced by decorative badges. Missing information remains marked until final data is supplied."
+            copy="Every formula begins with clearly stated ingredients, botanical identities, per-capsule quantities and responsible directions for use."
             dark
           />
           <QualityGrid />

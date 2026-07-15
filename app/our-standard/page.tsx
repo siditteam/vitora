@@ -97,17 +97,15 @@ export default function OurStandardPage() {
         <div className="shell grid-2">
           <Reveal effect="mask">
             <h2 className="section-title">
-              <SplitWords text="What stays unpublished until verified." />
+              <SplitWords text="The details that earn trust." />
             </h2>
           </Reveal>
           <Reveal effect="up" delay={200}>
             <p className="subhead">
               Ingredient quantities, botanical identities, manufacturing
-              standard, country of manufacture and label directions are now
-              sourced from the manufacturer&apos;s verified packing
-              specification. Independent lab testing results, batch
-              traceability and final pricing remain unpublished until those
-              documents are supplied.
+              information, country of manufacture and directions for use are
+              presented from the product packing specifications. Vitora publishes
+              quality information only when it can be stated clearly and responsibly.
             </p>
           </Reveal>
         </div>

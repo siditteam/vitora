@@ -41,17 +41,6 @@ export function Footer() {
             </Link>
           ))}
         </nav>
-        <div>
-          <p className="eyebrow">Social</p>
-          <div className="footer-social">
-            <a href="https://instagram.com" rel="noreferrer" target="_blank">
-              Instagram
-            </a>
-            <a href="https://youtube.com" rel="noreferrer" target="_blank">
-              YouTube
-            </a>
-          </div>
-        </div>
       </div>
     </footer>
   );

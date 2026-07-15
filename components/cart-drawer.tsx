@@ -26,11 +26,11 @@ export function CartDrawer() {
           <div className="empty-state">
             <h2>Your bag is quiet.</h2>
             <p className="copy">
-              Vitora Ready can be added from the product page. Checkout connects to
-              Shopify once credentials and product data are verified.
+              Choose Vitora Ready for men&apos;s daily vitality or Daily Core for
+              unisex everyday balance and resilience.
             </p>
-            <Link className="btn btn-primary" href="/products/vitora-ready" onClick={closeCart}>
-              Shop Vitora Ready
+            <Link className="btn btn-primary" href="/shop" onClick={closeCart}>
+              Explore both systems
             </Link>
           </div>
         ) : (
@@ -54,12 +54,8 @@ export function CartDrawer() {
                 </label>
               </div>
             ))}
-            <p className="placeholder-note copy">
-              Checkout handoff is intentionally disabled until Shopify product IDs,
-              pricing, tax and shipping configuration are verified.
-            </p>
             <Link className="btn btn-dark" href="/cart" onClick={closeCart}>
-              View cart
+              Review your bag
             </Link>
           </div>
         )}

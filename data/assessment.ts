@@ -39,7 +39,7 @@ export const questions: Question[] = [
     hint: "This routes your result. It is not scored.",
     options: [
       { label: "Men's energy & stamina", score: 0 },
-      { label: "An everyday foundation", score: 1 },
+      { label: "Everyday vitality & balance", score: 1 },
       { label: "Women's metabolic rhythm", score: 2 },
       { label: "Mineral strength & grounding", score: 3 },
       { label: "Just exploring", score: 4 }
@@ -268,11 +268,11 @@ export function matchSystem(goalIndex: number, weakest: Domain): SystemMatch {
     };
   }
   return {
-    title: "Daily Vitality System",
-    copy: "The Daily Foundation system — the broad base for everyday wellbeing — is coming. Start with the routine work below; it is the larger part of the result anyway.",
-    href: "/systems/daily-vitality",
-    cta: "View the system",
-    available: false
+    title: "Daily Core — Daily Vitality System",
+    copy: "Your profile points to broad everyday wellbeing. Daily Core is the available unisex system for steady energy, balance and resilience, designed to sit alongside the routine work below.",
+    href: "/products/daily-core",
+    cta: "View Daily Core",
+    available: true
   };
 }
 

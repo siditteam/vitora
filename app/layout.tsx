@@ -5,6 +5,8 @@ import { Footer } from "@/components/footer";
 import { CartProvider } from "@/components/cart-context";
 import { CartDrawer } from "@/components/cart-drawer";
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+
 export const metadata: Metadata = {
   title: {
     default: "Vitora - Modern Ayurvedic Vitality Systems",
@@ -12,7 +14,7 @@ export const metadata: Metadata = {
   },
   description:
     "Vitora creates modern vitality systems through Ayurvedic intelligence, responsible formulation and scientific transparency.",
-  metadataBase: new URL("https://vitora.example"),
+  metadataBase: new URL(siteUrl),
   openGraph: {
     title: "Vitora - Modern Ayurvedic Vitality Systems",
     description:
@@ -27,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Vitora",
-    url: "https://vitora.example",
+    url: siteUrl,
     slogan: "A system for vitality",
     description:
       "Modern vitality systems shaped by Ayurvedic intelligence and scientific discipline."

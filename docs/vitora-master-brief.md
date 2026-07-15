@@ -156,10 +156,10 @@ Where final structured data is unavailable, create editable content placeholders
 02 — DAILY VITALITY SYSTEM
 
 Product:
-Vitora Daily Foundation
+Vitora Daily Core
 
 Status:
-Confirmed / coming soon
+Available now
 
 Definition:
 An overall-health Ayurvedic formula intended to support the daily foundation of wellbeing.
@@ -441,8 +441,8 @@ All vitality systems
 /products/vitora-ready
 Full ecommerce product page
 
-/systems/daily-vitality
-Daily Foundation coming-soon page
+/products/daily-core
+Daily Core ecommerce product page
 
 /systems/womens-vitality
 Women’s Metabolic Hormone Rhythm coming-soon page
@@ -581,8 +581,8 @@ Explore the Vitora systems.
 Build four premium cards:
 
 1. Daily Vitality
-Daily Foundation
-Coming Soon
+Daily Core
+Available Now
 
 2. Men’s Vitality
 Vitora Ready
@@ -730,7 +730,6 @@ Headline:
 The system is growing.
 
 Display:
-- Daily Foundation
 - Women’s Metabolic Hormone Rhythm
 - Vitora Shilajit
 

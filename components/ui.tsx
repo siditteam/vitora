@@ -55,6 +55,17 @@ export function SystemCard({ system, dominant = false }: { system: System; domin
         <span className="mono">{system.number}</span>
         <span className="badge">{system.status}</span>
       </div>
+      {system.productImage ? (
+        <div className="system-card-product">
+          <Image
+            src={system.productImage}
+            alt={system.productImageAlt ?? `${system.formula} product`}
+            width={320}
+            height={320}
+            sizes="(max-width: 720px) 70vw, 22vw"
+          />
+        </div>
+      ) : null}
       <h3>{system.name}</h3>
       <p className="formula">{system.formula}</p>
       <p className="copy">{system.purpose}</p>
@@ -73,14 +84,14 @@ export function SystemCard({ system, dominant = false }: { system: System; domin
 
 export function QualityGrid({ className = "" }: { className?: string }) {
   const modules = [
-    ["Ingredient sourcing", "Verified via manufacturer specification"],
-    ["Botanical identification", "Verified — full botanical names on file"],
-    ["Extract information", "[EXTRACT RATIOS REQUIRED]"],
-    ["Manufacturing standard", "GMP-certified facility (Earth's Soul Ayurveda Pvt. Ltd.)"],
-    ["Testing", "[TESTING RESULTS REQUIRED]"],
-    ["Batch traceability", "[BATCH SYSTEM REQUIRED]"],
-    ["Product certifications", "ISO · GMP · AYUSH approved"],
-    ["Country of manufacture", "India (Greater Noida, Uttar Pradesh)"]
+    ["Ingredient clarity", "Botanical identities stated"],
+    ["Formula transparency", "Per-capsule quantities stated"],
+    ["Manufacturing standard", "GMP-certified facility"],
+    ["Product classification", "Ayurvedic proprietary medicine"],
+    ["Manufacturer", "Earth's Soul Ayurveda Pvt. Ltd."],
+    ["Manufacturing licence", "A-4785/2019"],
+    ["Pack standards", "ISO · GMP · AYUSH"],
+    ["Country of manufacture", "India · Greater Noida, Uttar Pradesh"]
   ];
 
   return (

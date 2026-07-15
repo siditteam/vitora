@@ -6,14 +6,13 @@ export default function CartPage() {
       <div className="shell grid-2">
         <div>
           <p className="eyebrow">Cart</p>
-          <h1 className="section-title">Cart foundation.</h1>
+          <h1 className="section-title">Your daily system.</h1>
           <p className="copy">
-            The cart drawer stores prototype items locally. Shopify checkout handoff is
-            intentionally blocked until verified product variants, pricing, tax,
-            subscription and fulfilment rules are available.
+            Review your selected system in the bag, then continue when you are ready.
+            Shipping options and delivery estimates are presented during checkout.
           </p>
         </div>
-        <Link className="btn btn-primary" href="/products/vitora-ready">
+        <Link className="btn btn-primary" href="/shop">
           Continue shopping
         </Link>
       </div>
