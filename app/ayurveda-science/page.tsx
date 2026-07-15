@@ -248,6 +248,10 @@ export default function AyurvedaSciencePage() {
                 Read our standard
               </Link>
             </div>
+            <p className="science-research-trail">
+              For those who want to follow the source trail: {" "}
+              <Link href="/research-notes">research notes ↗</Link>
+            </p>
           </Reveal>
         </div>
       </section>

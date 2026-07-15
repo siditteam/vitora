@@ -42,6 +42,10 @@ export function Footer() {
           ))}
         </nav>
       </div>
+      <div className="shell footer-research-meta">
+        <span className="mono">For the curious</span>
+        <Link href="/research-notes">Research notes ↗</Link>
+      </div>
     </footer>
   );
 }

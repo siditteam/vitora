@@ -414,6 +414,21 @@ img {
   gap: 12px 24px;
 }
 
+.footer-research-meta {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 44px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(252, 251, 247, 0.12);
+  color: rgba(252, 251, 247, 0.38);
+  font-size: 0.72rem;
+}
+
+.footer-research-meta a {
+  color: rgba(252, 251, 247, 0.58);
+}
+
 .footer-social {
   display: grid;
   gap: 10px;
@@ -1228,6 +1243,222 @@ textarea {
 .science-closer .closer-capsule.right {
   right: clamp(4%, 12vw, 18%);
   bottom: 18%;
+}
+
+.science-research-trail {
+  margin: 24px 0 0;
+  color: rgba(252, 251, 247, 0.48);
+  font-size: 0.78rem;
+}
+
+.science-research-trail a {
+  color: rgba(252, 251, 247, 0.72);
+  text-decoration: underline;
+  text-decoration-color: rgba(252, 251, 247, 0.24);
+  text-underline-offset: 4px;
+}
+
+/* ============================================================
+   Research notes — a quiet source trail
+   ============================================================ */
+
+.research-notes-hero {
+  background:
+    radial-gradient(circle at 82% 18%, rgba(232, 91, 34, 0.08), transparent 28%),
+    var(--vitora-white);
+}
+
+.research-notes-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(38px, 8vw, 120px);
+  align-items: end;
+}
+
+.research-notes-hero .section-title {
+  max-width: 9ch;
+  margin-top: 18px;
+}
+
+.research-notes-intro {
+  padding-bottom: 8px;
+}
+
+.research-notes-intro .copy {
+  margin-top: 24px;
+}
+
+.research-ledger {
+  position: relative;
+}
+
+.research-section-heading {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.32fr) minmax(0, 1fr);
+  gap: clamp(24px, 6vw, 88px);
+  align-items: start;
+}
+
+.research-section-heading .section-title {
+  max-width: 13ch;
+}
+
+.research-reference-list {
+  margin-top: clamp(48px, 7vw, 96px);
+  border-top: 1px solid rgba(252, 251, 247, 0.18);
+}
+
+.research-reference-row {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) minmax(110px, auto);
+  gap: clamp(14px, 3vw, 40px);
+  align-items: start;
+  padding: clamp(22px, 3vw, 34px) 0;
+  border-bottom: 1px solid rgba(252, 251, 247, 0.18);
+  color: inherit;
+  transition: padding-left 260ms ease, border-color 260ms ease;
+}
+
+.research-reference-row:hover {
+  padding-left: 10px;
+  border-color: rgba(243, 160, 112, 0.58);
+}
+
+.research-reference-row > span:nth-child(2) {
+  display: grid;
+  gap: 8px;
+}
+
+.research-reference-index,
+.research-reference-source {
+  color: rgba(252, 251, 247, 0.44);
+}
+
+.research-reference-subject {
+  color: var(--vitora-orange-soft);
+}
+
+.research-reference-row strong {
+  font-family: var(--font-serif), serif;
+  font-size: clamp(1.35rem, 2.2vw, 2rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.research-reference-row > span:nth-child(2) > span:last-child {
+  max-width: 62ch;
+  color: rgba(252, 251, 247, 0.58);
+  line-height: 1.55;
+}
+
+.research-reference-source {
+  justify-self: end;
+  padding-top: 3px;
+  text-align: right;
+}
+
+.research-ground {
+  background:
+    radial-gradient(circle at 4% 90%, rgba(232, 91, 34, 0.08), transparent 30%),
+    var(--vitora-stone);
+}
+
+.research-ground-intro {
+  display: grid;
+  grid-template-columns: minmax(170px, 0.32fr) minmax(0, 0.78fr) minmax(0, 0.9fr);
+  gap: clamp(22px, 5vw, 72px);
+  align-items: start;
+}
+
+.research-ground-intro .section-title {
+  font-size: clamp(2.8rem, 5vw, 5.2rem);
+}
+
+.research-ground-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: clamp(54px, 8vw, 108px);
+}
+
+.research-ground-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 360px;
+  padding: clamp(22px, 3vw, 34px);
+  border: 1px solid var(--vitora-border);
+  border-radius: var(--radius);
+  background: rgba(252, 251, 247, 0.5);
+}
+
+.research-ground-card .mono {
+  margin: 0;
+  color: var(--vitora-orange-deep);
+}
+
+.research-ground-card h3 {
+  margin: 42px 0 16px;
+  font-family: var(--font-serif), serif;
+  font-size: clamp(1.8rem, 2.8vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.research-ground-card > p:not(.mono) {
+  margin: 0 0 28px;
+  color: var(--vitora-smoke);
+  line-height: 1.6;
+}
+
+.research-ground-card a {
+  margin-top: auto;
+  color: var(--vitora-ink);
+  font-size: 0.84rem;
+  text-decoration: underline;
+  text-decoration-color: var(--vitora-border);
+  text-underline-offset: 5px;
+}
+
+.research-first-hand-note {
+  display: grid;
+  grid-template-columns: minmax(160px, 0.32fr) minmax(0, 1fr);
+  gap: clamp(20px, 5vw, 72px);
+  margin-top: clamp(38px, 6vw, 72px);
+  padding-top: 24px;
+  border-top: 1px solid var(--vitora-border);
+}
+
+.research-first-hand-note .mono {
+  margin: 0;
+  color: var(--vitora-orange-deep);
+}
+
+.research-first-hand-note > p:last-child {
+  max-width: 62ch;
+  margin: 0;
+  font-family: var(--font-serif), serif;
+  font-size: clamp(1.2rem, 2vw, 1.7rem);
+  line-height: 1.4;
+}
+
+.research-notes-close {
+  background: var(--vitora-white);
+}
+
+.research-notes-close .shell {
+  display: grid;
+  grid-template-columns: minmax(160px, 0.3fr) minmax(0, 1fr) auto;
+  gap: clamp(20px, 5vw, 72px);
+  align-items: center;
+}
+
+.research-notes-close p {
+  margin: 0;
+}
+
+.research-notes-close > .shell > p:nth-child(2) {
+  max-width: 54ch;
+  color: var(--vitora-smoke);
 }
 
 /* No-op reveal container — used with .stagger children */
@@ -3548,5 +3779,56 @@ textarea {
   .shop-copy-slide .button-row,
   .daily-core-copy .button-row {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .research-notes-hero-grid,
+  .research-section-heading,
+  .research-ground-intro,
+  .research-first-hand-note,
+  .research-notes-close .shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .research-notes-hero-grid {
+    gap: 30px;
+  }
+
+  .research-notes-hero .section-title,
+  .research-section-heading .section-title {
+    max-width: none;
+  }
+
+  .research-reference-row {
+    grid-template-columns: 34px minmax(0, 1fr);
+  }
+
+  .research-reference-source {
+    grid-column: 2;
+    justify-self: start;
+    padding-top: 4px;
+    text-align: left;
+  }
+
+  .research-ground-intro {
+    gap: 20px;
+  }
+
+  .research-ground-grid {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 48px;
+  }
+
+  .research-ground-card {
+    min-height: 310px;
+  }
+
+  .research-notes-close .shell {
+    align-items: start;
+  }
+
+  .footer-research-meta {
+    justify-content: flex-start;
   }
 }

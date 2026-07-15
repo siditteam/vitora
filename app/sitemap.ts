@@ -12,6 +12,7 @@ const routes = [
   "/systems/mineral-vitality",
   "/our-standard",
   "/ayurveda-science",
+  "/research-notes",
   "/about",
   "/journal",
   "/vitality-assessment",
@@ -27,6 +28,6 @@ const routes = [
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((route) => ({
     url: `${siteUrl}${route}`,
-    lastModified: new Date("2026-07-15")
+    lastModified: new Date("2026-07-16")
   }));
 }
